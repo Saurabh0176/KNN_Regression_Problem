@@ -2,8 +2,7 @@ Flask
 scikit-learn
 numpy
 pandas
-<<<<<<< HEAD
+
 gunicorn
-=======
-gunicorn
->>>>>>> bfe8e3436f09fee8ac13e248b9ccaaecdb7a6d3d
+
+
